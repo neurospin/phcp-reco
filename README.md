@@ -24,7 +24,7 @@ Dependencies:
 - [ANTS](https://github.com/ANTsX/ANTs) (tested with version 2.5.4)
 - [Gkg](https://framagit.org/cpoupon/gkg) (locally distributed Singularity containers)
 - [dcm2bids](https://github.com/unfmontreal/Dcm2Bids) (tested with version 3.2.0)
-- [dcm2niix](https://github.com/rordenlab/dcm2niix) (tested with version 1.0.20250505)
+- [dcm2niix](https://github.com/rordenlab/dcm2niix) v1.0.20260416 or later
 
 ```shell
 git clone https://github.com/neurospin/phcp-reco.git

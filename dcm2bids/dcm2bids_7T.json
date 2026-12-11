@@ -1,4 +1,5 @@
 {
+  "dcm2niixOptions": "-v 1 -b y -ba y -z y -i y",
   "descriptions": [
     {
       "datatype": "anat",
